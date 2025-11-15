@@ -1,6 +1,6 @@
 # How to clone
 ```sh
-git clone https://github.com/concertypin/template -b kotlin-expressjs
+git clone https://github.com/templecon/template-kotlin-expressjs
 ```
 # How to build
 ```sh
